@@ -1,0 +1,8 @@
+{
+  "_note": "SkillHub 发布元数据。★ 更新检查不比版本号（平台显示版本与包内版本可能错位），只看发布产物身份 ETag / Last-Modified：与本文件记录的基线不同，即远端已更新。★★ 基线不记在本文件里——「一个包不可能装下自己的 ETag」（该文件本身就在包里，新装用户基线永远是打包那刻的旧值，每次检查都误报）。基线存包外 ~/.agent-assignment-aligner/<包名>/.update_check.json 的 baseline_etag；本文件只留静态 hub 信息与下载地址。★ 不记包字节数：该 API 走分块传输，content-length 恒为 1，拿不到真值就不写假值。★★ 上架前 hub_url/hub_slug/download_api 为占位：未上架时 check_update 会优雅降级报「未配置发布地址」，不阻断、不误报。上架后须把三项填成真实值，再跑 --remember 记基线。",
+  "skill": "agent-assignment-aligner",
+  "display_name": "agent交办对齐使者",
+  "hub_url": "https://skillhub.cn/skills/agent-assignment-aligner",
+  "hub_slug": "@user_7fe4e887/agent-assignment-aligner",
+  "download_api": "https://api.skillhub.cn/api/v1/download?slug=%40user_7fe4e887%2Fagent-assignment-aligner"
+}
